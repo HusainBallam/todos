@@ -1,0 +1,1 @@
+-- Empty seed. Populate with sample data after `supabase start` if desired.

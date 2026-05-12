@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init *)",
+      "Bash(npm --version)",
+      "Bash(npx --version)",
+      "Bash(supabase --version)",
+      "mcp__Claude_in_Chrome__list_connected_browsers",
+      "Bash(lsof -i :3000 2>/dev/null | head -3 && tail -30 /tmp/dev-server.log)",
+      "Bash(netstat -ano)",
+      "Bash(curl -s -I http://localhost:3000)"
+    ]
+  }
+}
